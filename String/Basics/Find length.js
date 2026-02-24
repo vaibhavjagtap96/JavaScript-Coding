@@ -1,13 +1,26 @@
 let str = "HelloWorld";
 let count = 0;
 
-for (let i = 0; str[i] !== undefined; i++) {
-    count++;
+for (let i = 0; i<str.length; i++) {
+    count++; 
 }
 
 console.log("Length of string:", count);
 
+
 // -----------------------------------------------------
+
+// let str = "HelloWorld";
+// let count = 0;
+
+// for (let i = 0; str[i] !== undefined; i++) {
+//     count++;
+// }
+
+// console.log("Length of string:", count);
+
+// -------------------------------------------------------
+
 
 // let str = "JavaScript";
 // let count = 0;

@@ -1,24 +1,24 @@
-let str = "JavaScript is very easy";
-let c = 0;
+let str = "Hello World";
 
-for (let i = 0; str[i] !== undefined; i++) {
+let vowels = 0;
+let consonants = 0;
 
-    // जर character alphabet असेल
-    if (
-        (str[i] >= 'a' && str[i] <= 'z') ||
-        (str[i] >= 'A' && str[i] <= 'Z')
-    ) {
+for (let i = 0; i < str.length; i++) {
 
-        // आणि तो vowel नसेल तर तो consonant आहे
-        if (
-            str[i] != 'a' && str[i] != 'e' && str[i] != 'i' &&
-            str[i] != 'o' && str[i] != 'u' &&
-            str[i] != 'A' && str[i] != 'E' && str[i] != 'I' &&
-            str[i] != 'O' && str[i] != 'U'
-        ) {
-            c++; // consonant सापडला म्हणून count वाढवतो
+    let ch = str[i];
+
+    // check if alphabet
+    if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
+
+        // vowel check (manual — no function)
+        if (ch === 'A' || ch === 'E' || ch === 'I' || ch === 'O' || ch === 'U' ||
+            ch === 'a' || ch === 'e' || ch === 'i' || ch === 'o' || ch === 'u') {
+            vowels++;
+        } else {
+            consonants++;
         }
     }
 }
 
-console.log("Total consonants:", c);
+console.log("Vowels:", vowels);
+console.log("Consonants:", consonants);

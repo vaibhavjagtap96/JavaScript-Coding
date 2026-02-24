@@ -3,30 +3,29 @@
 Basics *************************************************
 
 
-Find length of a string (without using inbuilt function)
+Find length of a string (without using inbuilt function) *
 
-Count number of characters in a string
+Count number of characters in a string *
 
-Count number of words in a string
-                                
-Count vowels and consonants 
+Count number of words in a string * 
+                                 
+Count vowels and consonants  * 
 
-Count digits, alphabets, and special characters
+Count digits, alphabets, and special characters * 
 
-Convert string to uppercase * 
+Convert string to uppercase *
 
 Convert string to lowercase *
 
 Toggle case of characters *
 
-Reverse a string
+Reverse a string * 
 
-Check whether string is empty or not 
+Check whether string is empty or not * 
 
 
 
 Comparison & Checking **************************
-
 
 
 Check two strings are equal or not

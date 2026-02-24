@@ -1,27 +1,29 @@
-let str = "JavaScript@2026!#";
-let digits = 0, alphabets = 0, special = 0;
+let str = "Hello123@#World!";
 
-for (let i = 0; str[i] !== undefined; i++) {
+let alphabets = 0;
+let digits = 0;
+let special = 0;
 
-    // जर character digit (0 ते 9) असेल
-    if (str[i] >= '0' && str[i] <= '9') {
-        digits++;
-    }
+for (let i = 0; i < str.length; i++) {
 
-    // जर character alphabet (A-Z किंवा a-z) असेल
-    else if (
-        (str[i] >= 'A' && str[i] <= 'Z') ||
-        (str[i] >= 'a' && str[i] <= 'z')
-    ) {
+    let ch = str[i];
+
+    // alphabet check
+    if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) {
         alphabets++;
     }
 
-    // वरचे दोन्ही नसतील तर तो special character
+    // digit check
+    else if (ch >= '0' && ch <= '9') {
+        digits++;
+    }
+
+    // everything else = special character
     else {
         special++;
     }
 }
 
-console.log("Digits:", digits);
 console.log("Alphabets:", alphabets);
-console.log("Special Characters:", special);
+console.log("Digits:", digits);
+console.log("Special characters:", special);

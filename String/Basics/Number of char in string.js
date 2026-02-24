@@ -6,3 +6,14 @@ for (let i = 0; str[i] !== undefined; i++) {
 }
 
 console.log("Number of characters:", count);
+
+//--------------------------------------
+
+// let str = "JavaScript";
+// let count = 0;
+
+// for (let i = 0; i < str.length; i++) {
+//     count++;
+// }
+
+// console.log("Number of characters:", count);
